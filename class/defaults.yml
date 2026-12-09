@@ -10,7 +10,7 @@ parameters:
       registry:
         registry: docker.io
         repository: library/registry
-        tag: '3.1.3'
+        tag: '3.1.4'
       redis:
         registry: docker.io
         repository: library/redis
