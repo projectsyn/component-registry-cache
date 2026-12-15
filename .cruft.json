@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/projectsyn/commodore-component-template.git",
-  "commit": "d0e9f8dc2b85344a283aea02369d3ec7548e388d",
+  "commit": "0467318f7556e7003d16ce74a483f3a0be108f81",
   "checkout": "main",
   "context": {
     "cookiecutter": {
@@ -25,7 +25,7 @@
       "github_name": "component-registry-cache",
       "github_url": "https://github.com/projectsyn/component-registry-cache",
       "_template": "https://github.com/projectsyn/commodore-component-template.git",
-      "_commit": "d0e9f8dc2b85344a283aea02369d3ec7548e388d"
+      "_commit": "0467318f7556e7003d16ce74a483f3a0be108f81"
     }
   },
   "directory": null
