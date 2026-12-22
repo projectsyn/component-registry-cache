@@ -83,7 +83,7 @@ spec:
             - serve
             - /run/distribution/config.yml
           env: []
-          image: docker.io/library/registry:3.1.4
+          image: docker.io/library/registry:3.1.5
           imagePullPolicy: IfNotPresent
           name: registry
           ports:
